@@ -1,0 +1,10 @@
+id = "rvn"
+name = "RVN"
+schema_version = 1
+version = "0.0.1"
+authors = ["Dawson"]
+repository = "https://github.com/dawsoncarsoulle-lab/rvn-zed-extension"
+
+[grammars.rvn]
+repository = "https://github.com/dawsoncarsoulle-lab/tree-sitter-rvn"
+rev = "a5357534041d2a601bb57c315b16c8af30375a99"
